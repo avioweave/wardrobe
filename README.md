@@ -1,9 +1,9 @@
 # AvioWeave Wardrobe
 
-> **Working codename — not yet confirmed by Lewis.** See the `project-naming` convention:
-> this name passed a quick collision check but hasn't been signed off.
+See the `project-naming` convention:
+this name passed a quick collision check but hasn't been signed off.
 
-AvioWeave Wardrobe (working name): clothing, accessories and hairstyles for AvioWeave People, exported as a JSON package.
+AvioWeave Wardrobe: clothing, accessories and hairstyles for AvioWeave People, exported as a JSON package.
 
 Part of the [AvioWeave](https://github.com/avioweave) family. Tracked issues:
 [avioweave/avioweave#1-#5](https://github.com/avioweave/avioweave/issues?q=is%3Aissue+%5BWardrobe%5D).
